@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain
+langchain-core
+langchain-groq
+python-dotenv
+faiss-cpu
+openai
+tiktoken
+langgraph-checkpoint-sqlite
